@@ -64,6 +64,9 @@ AI/ML Engineer | Deep Learning | Generative AI | Full-Stack Development
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" height="40" alt="AWS logo" />
 <img width="12" /> 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo" /> 
+<img width="12" /> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg"  height="40" alt="djangorest logo" />
+
 
 </div>
 
