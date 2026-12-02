@@ -135,13 +135,14 @@ I am an **AI/ML Engineer** focused on transforming complex ideas into practical,
     <strong>Stack:</strong> <code>Django</code> <code>Selenium</code> <code>Web Scraping</code> <code>SQL</code> &nbsp;•&nbsp; <a href="https://github.com/arjjvn">View Repository →</a>
   </blockquote>
 </details>
-<h2 align="left">Github States</h2>
 
+## 📊 GitHub Stats
 
-###
-
-
-[![Arjun's GitHub stats-Dark](https://github-readme-stats-fast.vercel.app/api?username=arjjvn&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/arjjzzzz/github-readme-stats#gh-dark-mode-only)
-
-###
-
+<div align="center">
+  <a href="https://github.com/arjjvn">
+    <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=arjjvn&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/arjjvn">
+    <img height="170" src="https://streak-stats.demolab.com/?user=arjjvn&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E" alt="GitHub Streak" />
+  </a>
+</div>
